@@ -22,8 +22,10 @@
 
 ## 目前的最新消息
 
+- 2026-12-23：國際研討會AI隨行助理 Second Chair 介紹影片（YouTube https://youtu.be/LArI7TiZkHo 嵌入）
+- 2026-12-08：現金流量表八種型態影片（stock-analysis 網站 reports/cashflow_eight_types.html；YouTube https://youtu.be/wxzNnFQ7VWI 嵌入）
 - 2026-11-25：115年律師二試民法兩題六小題互動講義全數上線（配圖 assets/news-115-civil-essays.jpg，取自第二題（一）影片；影片陸續上傳）
-- 2026-11-21：TAAI 2026 國際研討會簡報影音（中文 https://youtu.be/3Iz3-9Vrx1o ，英文 https://youtu.be/4W_V0Ph81s0 ）
+- （已改成下方一行連結）2026-11-21：TAAI 2026 國際研討會簡報影音（中文 https://youtu.be/3Iz3-9Vrx1o ，英文 https://youtu.be/4W_V0Ph81s0 ）
 
 ## 訪客計數器
 
